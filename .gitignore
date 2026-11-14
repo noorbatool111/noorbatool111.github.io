@@ -1,0 +1,11 @@
+# Personal documents - never commit
+*.pdf
+CV*
+Resume*
+resume*
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

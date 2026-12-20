@@ -12,3 +12,7 @@ desktop.ini
 
 # Published CV (intentionally public - linked from the QR code)
 !cv.pdf
+
+# QR code assets (note: core.ignorecase makes the CV* rule above match cv-qr.*)
+!qr/*.png
+!qr/*.svg

@@ -9,3 +9,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 .vscode/
+
+# Published CV (intentionally public - linked from the QR code)
+!cv.pdf
